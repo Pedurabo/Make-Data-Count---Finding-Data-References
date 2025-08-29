@@ -1,0 +1,8 @@
+{
+  "total_predictions": 53044,
+  "label_distribution": {
+    "Missing": 53044
+  },
+  "submission_file": "competition_submission_optimized.csv",
+  "generated_at": "2025-08-29T10:30:21.214152"
+}

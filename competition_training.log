@@ -1,0 +1,64 @@
+2025-08-28 13:45:41,223 - INFO - Starting comprehensive competition model training...
+2025-08-28 13:45:41,224 - INFO - Loading processed training data...
+2025-08-28 13:45:41,237 - INFO - Loaded 11 processed training samples
+2025-08-28 13:45:41,237 - INFO - Loading processed test data...
+2025-08-28 13:46:19,723 - INFO - Loaded 53044 test samples
+2025-08-28 13:46:19,808 - INFO - Prepared 11 samples for training
+2025-08-28 13:46:19,829 - INFO - Label distribution: {0: 10, 1: 1}
+2025-08-28 13:46:37,053 - INFO - Model initialized on cpu
+2025-08-28 13:46:37,083 - INFO - Training Fold 1/5
+2025-08-28 13:46:37,089 - INFO - Epoch 1/3
+2025-08-28 13:46:47,947 - INFO - Epoch 1: Train F1: 0.0000, Val F1: 0.0000
+2025-08-28 13:46:47,947 - INFO - Epoch 2/3
+2025-08-28 13:46:58,420 - INFO - Epoch 2: Train F1: 0.0000, Val F1: 0.0000
+2025-08-28 13:46:58,421 - INFO - Epoch 3/3
+2025-08-28 13:47:10,317 - INFO - Epoch 3: Train F1: 0.4000, Val F1: 0.5333
+2025-08-28 13:47:10,711 - INFO - Model saved to best_competition_model
+2025-08-28 13:47:10,712 - INFO - New best model saved with F1: 0.5333
+2025-08-28 13:47:11,482 - INFO - Fold 1 F1 Score: 0.5333
+2025-08-28 13:47:11,483 - INFO - Training Fold 2/5
+2025-08-28 13:47:11,505 - INFO - Epoch 1/3
+2025-08-28 13:47:22,474 - INFO - Epoch 1: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:47:22,909 - INFO - Model saved to best_competition_model
+2025-08-28 13:47:22,910 - INFO - New best model saved with F1: 1.0000
+2025-08-28 13:47:22,910 - INFO - Epoch 2/3
+2025-08-28 13:47:33,574 - INFO - Epoch 2: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:47:33,575 - INFO - Epoch 3/3
+2025-08-28 13:47:44,029 - INFO - Epoch 3: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:47:44,483 - INFO - Fold 2 F1 Score: 1.0000
+2025-08-28 13:47:44,483 - INFO - Training Fold 3/5
+2025-08-28 13:47:44,488 - INFO - Epoch 1/3
+2025-08-28 13:47:55,174 - INFO - Epoch 1: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:47:55,529 - INFO - Model saved to best_competition_model
+2025-08-28 13:47:55,530 - INFO - New best model saved with F1: 1.0000
+2025-08-28 13:47:55,530 - INFO - Epoch 2/3
+2025-08-28 13:48:06,486 - INFO - Epoch 2: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:48:06,486 - INFO - Epoch 3/3
+2025-08-28 13:48:18,015 - INFO - Epoch 3: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:48:18,597 - INFO - Fold 3 F1 Score: 1.0000
+2025-08-28 13:48:18,597 - INFO - Training Fold 4/5
+2025-08-28 13:48:18,603 - INFO - Epoch 1/3
+2025-08-28 13:48:30,418 - INFO - Epoch 1: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:48:30,903 - INFO - Model saved to best_competition_model
+2025-08-28 13:48:30,904 - INFO - New best model saved with F1: 1.0000
+2025-08-28 13:48:30,904 - INFO - Epoch 2/3
+2025-08-28 13:48:42,219 - INFO - Epoch 2: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:48:42,222 - INFO - Epoch 3/3
+2025-08-28 13:48:53,272 - INFO - Epoch 3: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:48:53,830 - INFO - Fold 4 F1 Score: 1.0000
+2025-08-28 13:48:53,831 - INFO - Training Fold 5/5
+2025-08-28 13:48:53,834 - INFO - Epoch 1/3
+2025-08-28 13:49:04,256 - INFO - Epoch 1: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:49:04,832 - INFO - Model saved to best_competition_model
+2025-08-28 13:49:04,832 - INFO - New best model saved with F1: 1.0000
+2025-08-28 13:49:04,832 - INFO - Epoch 2/3
+2025-08-28 13:49:15,772 - INFO - Epoch 2: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:49:15,773 - INFO - Epoch 3/3
+2025-08-28 13:49:26,819 - INFO - Epoch 3: Train F1: 0.8366, Val F1: 1.0000
+2025-08-28 13:49:27,452 - INFO - Fold 5 F1 Score: 1.0000
+2025-08-28 13:49:27,453 - INFO - Training final model on full dataset...
+2025-08-28 13:49:27,466 - INFO - Epoch 1/5
+2025-08-28 13:49:36,662 - INFO - Epoch 1: Train F1: 0.8167, Val F1: 1.0000
+2025-08-28 13:49:37,066 - INFO - Model saved to best_competition_model
+2025-08-28 13:49:37,066 - INFO - New best model saved with F1: 1.0000
+2025-08-28 13:49:37,067 - INFO - Epoch 2/5
